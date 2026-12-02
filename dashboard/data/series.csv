@@ -1402,6 +1402,7 @@ base_monetaria,2026-11-19,47164454.0,millones de ARS,BCRA
 base_monetaria,2026-11-20,47146751.0,millones de ARS,BCRA
 base_monetaria,2026-11-24,47515607.0,millones de ARS,BCRA
 base_monetaria,2026-11-25,45894059.0,millones de ARS,BCRA
+base_monetaria,2026-11-26,46550099.0,millones de ARS,BCRA
 billetes_publico,2024-01-02,6641071.0,millones de ARS,BCRA
 billetes_publico,2024-01-03,6620361.0,millones de ARS,BCRA
 billetes_publico,2024-01-04,6620037.0,millones de ARS,BCRA
@@ -2099,10 +2100,11 @@ billetes_publico,2026-11-13,27262394.0,millones de ARS,BCRA
 billetes_publico,2026-11-16,27331862.0,millones de ARS,BCRA
 billetes_publico,2026-11-17,27284275.0,millones de ARS,BCRA
 billetes_publico,2026-11-18,27299504.0,millones de ARS,BCRA
-billetes_publico,2026-11-19,27324779.0,millones de ARS,BCRA
+billetes_publico,2026-11-19,27323997.0,millones de ARS,BCRA
 billetes_publico,2026-11-20,27366027.0,millones de ARS,BCRA
 billetes_publico,2026-11-24,27413618.0,millones de ARS,BCRA
-billetes_publico,2026-11-25,27403536.0,millones de ARS,BCRA
+billetes_publico,2026-11-25,27404183.0,millones de ARS,BCRA
+billetes_publico,2026-11-26,27434626.0,millones de ARS,BCRA
 circulacion_monetaria,2024-01-02,7463885.0,millones de ARS,BCRA
 circulacion_monetaria,2024-01-03,7475870.0,millones de ARS,BCRA
 circulacion_monetaria,2024-01-04,7478077.0,millones de ARS,BCRA
@@ -2804,6 +2806,7 @@ circulacion_monetaria,2026-11-19,29814402.0,millones de ARS,BCRA
 circulacion_monetaria,2026-11-20,29819346.0,millones de ARS,BCRA
 circulacion_monetaria,2026-11-24,29923203.0,millones de ARS,BCRA
 circulacion_monetaria,2026-11-25,29964039.0,millones de ARS,BCRA
+circulacion_monetaria,2026-11-26,30017015.0,millones de ARS,BCRA
 deuda_bruta_tesoro,2024-01-31,381272.8,millones de USD,Secretaría de Finanzas
 deuda_bruta_tesoro,2024-02-29,386539.8,millones de USD,Secretaría de Finanzas
 deuda_bruta_tesoro,2024-03-31,403052.39999999997,millones de USD,Secretaría de Finanzas
@@ -3607,6 +3610,7 @@ letras_bcra_moneda_extranjera,2026-11-19,7642528.0,millones de ARS,BCRA
 letras_bcra_moneda_extranjera,2026-11-20,7705937.0,millones de ARS,BCRA
 letras_bcra_moneda_extranjera,2026-11-24,7784492.0,millones de ARS,BCRA
 letras_bcra_moneda_extranjera,2026-11-25,7865649.0,millones de ARS,BCRA
+letras_bcra_moneda_extranjera,2026-11-26,7826858.0,millones de ARS,BCRA
 letras_bcra_pesos,2024-01-02,156305.0,millones de ARS,BCRA
 letras_bcra_pesos,2024-01-03,153835.0,millones de ARS,BCRA
 letras_bcra_pesos,2024-01-04,154321.0,millones de ARS,BCRA
@@ -4308,6 +4312,7 @@ letras_bcra_pesos,2026-11-19,223086.0,millones de ARS,BCRA
 letras_bcra_pesos,2026-11-20,227022.0,millones de ARS,BCRA
 letras_bcra_pesos,2026-11-24,229904.0,millones de ARS,BCRA
 letras_bcra_pesos,2026-11-25,233565.0,millones de ARS,BCRA
+letras_bcra_pesos,2026-11-26,230988.0,millones de ARS,BCRA
 m2,2024-01-02,35033381.0,millones de ARS,BCRA
 m2,2024-01-03,34761450.0,millones de ARS,BCRA
 m2,2024-01-04,34884980.0,millones de ARS,BCRA
@@ -4994,20 +4999,21 @@ m2,2026-10-26,92239180.0,millones de ARS,BCRA
 m2,2026-10-27,92149383.0,millones de ARS,BCRA
 m2,2026-10-28,93545792.0,millones de ARS,BCRA
 m2,2026-10-29,96188681.0,millones de ARS,BCRA
-m2,2026-10-30,96471870.0,millones de ARS,BCRA
+m2,2026-10-30,96480196.0,millones de ARS,BCRA
 m2,2026-11-02,95435601.0,millones de ARS,BCRA
 m2,2026-11-03,94618430.0,millones de ARS,BCRA
 m2,2026-11-04,94979900.0,millones de ARS,BCRA
-m2,2026-11-05,95817661.0,millones de ARS,BCRA
-m2,2026-11-11,93553636.0,millones de ARS,BCRA
-m2,2026-11-12,96264644.0,millones de ARS,BCRA
-m2,2026-11-13,96231446.0,millones de ARS,BCRA
-m2,2026-11-16,96394831.0,millones de ARS,BCRA
-m2,2026-11-17,94393913.0,millones de ARS,BCRA
-m2,2026-11-18,95810394.0,millones de ARS,BCRA
-m2,2026-11-19,96031903.0,millones de ARS,BCRA
-m2,2026-11-20,95569846.0,millones de ARS,BCRA
-m2,2026-11-24,97246682.0,millones de ARS,BCRA
+m2,2026-11-05,95841975.0,millones de ARS,BCRA
+m2,2026-11-11,93533853.0,millones de ARS,BCRA
+m2,2026-11-12,96243594.0,millones de ARS,BCRA
+m2,2026-11-13,96210399.0,millones de ARS,BCRA
+m2,2026-11-16,96369775.0,millones de ARS,BCRA
+m2,2026-11-17,94360161.0,millones de ARS,BCRA
+m2,2026-11-18,95800849.0,millones de ARS,BCRA
+m2,2026-11-19,96011649.0,millones de ARS,BCRA
+m2,2026-11-20,95556447.0,millones de ARS,BCRA
+m2,2026-11-24,97243241.0,millones de ARS,BCRA
+m2,2026-11-25,99004925.0,millones de ARS,BCRA
 m2_transaccional_privado,2024-01-02,20233948.74,millones de ARS,BCRA
 m2_transaccional_privado,2024-01-03,20224622.768,millones de ARS,BCRA
 m2_transaccional_privado,2024-01-04,20356061.145,millones de ARS,BCRA
@@ -5694,20 +5700,21 @@ m2_transaccional_privado,2026-10-26,62873238.5,millones de ARS,BCRA
 m2_transaccional_privado,2026-10-27,63022239.09,millones de ARS,BCRA
 m2_transaccional_privado,2026-10-28,64075296.062,millones de ARS,BCRA
 m2_transaccional_privado,2026-10-29,66411711.806,millones de ARS,BCRA
-m2_transaccional_privado,2026-10-30,69354230.292,millones de ARS,BCRA
+m2_transaccional_privado,2026-10-30,69362317.351,millones de ARS,BCRA
 m2_transaccional_privado,2026-11-02,68930842.387,millones de ARS,BCRA
 m2_transaccional_privado,2026-11-03,68365431.193,millones de ARS,BCRA
 m2_transaccional_privado,2026-11-04,69356419.528,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-05,70601488.695,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-11,67817884.218,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-12,68779448.569,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-13,67234118.558,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-16,65857859.989,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-17,65223810.444,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-18,65252770.774,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-19,65313078.281,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-20,65043409.594,millones de ARS,BCRA
-m2_transaccional_privado,2026-11-24,65829367.083,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-05,70625802.695,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-11,67798155.447,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-12,68758398.569,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-13,67213616.841,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-16,65833609.434,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-17,65184590.192,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-18,65239187.946,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-19,65258000.653,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-20,65031195.119,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-24,65822438.083,millones de ARS,BCRA
+m2_transaccional_privado,2026-11-25,66349260.217,millones de ARS,BCRA
 m3,2024-01-31,58005492654.0,miles de ARS,BCRA
 m3,2024-02-29,61609739614.0,miles de ARS,BCRA
 m3,2024-03-31,67154832360.0,miles de ARS,BCRA
@@ -6427,21 +6434,22 @@ prestamos_sector_privado,2026-10-26,150366599.0,millones de ARS,BCRA
 prestamos_sector_privado,2026-10-27,150907991.0,millones de ARS,BCRA
 prestamos_sector_privado,2026-10-28,151176541.0,millones de ARS,BCRA
 prestamos_sector_privado,2026-10-29,151406005.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-10-30,151627844.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-10-30,151663004.0,millones de ARS,BCRA
 prestamos_sector_privado,2026-11-02,151686189.0,millones de ARS,BCRA
 prestamos_sector_privado,2026-11-03,152035351.0,millones de ARS,BCRA
 prestamos_sector_privado,2026-11-04,151448799.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-05,151205823.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-11,150269319.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-12,151477093.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-13,150881512.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-16,151018434.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-17,151538631.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-18,152035439.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-19,152294700.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-20,153060880.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-24,154338492.0,millones de ARS,BCRA
-prestamos_sector_privado,2026-11-25,155526285.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-05,151211863.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-11,150277330.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-12,151507115.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-13,150906535.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-16,151045631.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-17,151566059.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-18,152061335.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-19,152403225.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-20,153086922.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-24,154326365.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-25,155738302.0,millones de ARS,BCRA
+prestamos_sector_privado,2026-11-26,156029005.0,millones de ARS,BCRA
 tipo_cambio_mayorista,2024-01-02,810.65,ARS por USD,BCRA
 tipo_cambio_mayorista,2024-01-03,811.15,ARS por USD,BCRA
 tipo_cambio_mayorista,2024-01-04,811.75,ARS por USD,BCRA
@@ -7145,6 +7153,7 @@ tipo_cambio_mayorista,2026-11-24,1592.0227,ARS por USD,BCRA
 tipo_cambio_mayorista,2026-11-25,1608.6204,ARS por USD,BCRA
 tipo_cambio_mayorista,2026-11-26,1600.6872,ARS por USD,BCRA
 tipo_cambio_mayorista,2026-11-27,1600.8752,ARS por USD,BCRA
+tipo_cambio_mayorista,2026-11-30,1608.4695,ARS por USD,BCRA
 bitcoin,2024-01-01,44167.33,USD,Yahoo Finance
 bitcoin,2024-01-02,44957.97,USD,Yahoo Finance
 bitcoin,2024-01-03,42848.18,USD,Yahoo Finance
@@ -8210,4 +8219,5 @@ bitcoin,2026-11-27,59866.37,USD,Yahoo Finance
 bitcoin,2026-11-28,59321.42,USD,Yahoo Finance
 bitcoin,2026-11-29,59959.48,USD,Yahoo Finance
 bitcoin,2026-11-30,59535.66,USD,Yahoo Finance
-bitcoin,2026-12-01,61254.23,USD,Yahoo Finance
+bitcoin,2026-12-01,59621.58,USD,Yahoo Finance
+bitcoin,2026-12-02,59488.39,USD,Yahoo Finance
