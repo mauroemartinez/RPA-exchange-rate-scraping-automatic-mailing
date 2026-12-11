@@ -19,12 +19,12 @@
 [![Pydantic](https://img.shields.io/badge/Pydantic-validated-E92063?style=flat&logo=pydantic&logoColor=white)](https://docs.pydantic.dev)
 [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org)
 [![python-pptx](https://img.shields.io/badge/python--pptx-executive_deck-B7472A?style=flat)](https://python-pptx.readthedocs.io)
-[![Estado](https://img.shields.io/badge/Status-Running_in_Production-28a745?style=flat)](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing)
+[![Estado](https://img.shields.io/badge/Status-Running_in_Production-28a745?style=flat)](https://github.com/mauroemartinez/macro-argentina-report)
 
-[![CI](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/actions/workflows/ci.yml/badge.svg)](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/actions/workflows/ci.yml)
-[![Último commit](https://img.shields.io/github/last-commit/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing?style=flat&color=6c757d)](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/commits/main)
-[![Lenguaje principal](https://img.shields.io/github/languages/top/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing?style=flat&color=6c757d)](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing)
-[![Tamaño del repo](https://img.shields.io/github/repo-size/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing?style=flat&color=6c757d)](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing)
+[![CI](https://github.com/mauroemartinez/macro-argentina-report/actions/workflows/ci.yml/badge.svg)](https://github.com/mauroemartinez/macro-argentina-report/actions/workflows/ci.yml)
+[![Último commit](https://img.shields.io/github/last-commit/mauroemartinez/macro-argentina-report?style=flat&color=6c757d)](https://github.com/mauroemartinez/macro-argentina-report/commits/main)
+[![Lenguaje principal](https://img.shields.io/github/languages/top/mauroemartinez/macro-argentina-report?style=flat&color=6c757d)](https://github.com/mauroemartinez/macro-argentina-report)
+[![Tamaño del repo](https://img.shields.io/github/repo-size/mauroemartinez/macro-argentina-report?style=flat&color=6c757d)](https://github.com/mauroemartinez/macro-argentina-report)
 
 <p align="left">
   <a href="#-qu%C3%A9-llega-a-la-casilla-cada-d%C3%ADa-h%C3%A1bil">📬 El mail</a> ·
@@ -75,15 +75,15 @@ Los gráficos de arriba son los reales: el pipeline los sube con un commit a `Pr
 ---
 
 ## 📊 La presentación ejecutiva de hoy
-El pipeline rearma todos los días hábiles una presentación de PowerPoint de nueve diapositivas y conserva solo la última, en la rama [`reporte-ejecutivo`](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/tree/reporte-ejecutivo).
+El pipeline rearma todos los días hábiles una presentación de PowerPoint de nueve diapositivas y conserva solo la última, en la rama [`reporte-ejecutivo`](https://github.com/mauroemartinez/macro-argentina-report/tree/reporte-ejecutivo).
 
 <p align="center">
-  <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2FRPA-exchange-rate-scraping-automatic-mailing%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx">
+  <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2Fmacro-argentina-report%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx">
     <img src="Assets/Presentacion-v2.jpg" width="900" alt="Presentación ejecutiva: las nueve diapositivas">
   </a>
 </p>
 
-**[▶️ Ver online la presentación de hoy](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2FRPA-exchange-rate-scraping-automatic-mailing%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx)** · [⬇️ Descargar el .pptx](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/raw/reporte-ejecutivo/Reporte%20Ejecutivo.pptx)
+**[▶️ Ver online la presentación de hoy](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2Fmacro-argentina-report%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx)** · [⬇️ Descargar el .pptx](https://github.com/mauroemartinez/macro-argentina-report/raw/reporte-ejecutivo/Reporte%20Ejecutivo.pptx)
 
 ---
 
@@ -252,7 +252,7 @@ Una corrida de prueba deja en una carpeta temporal los siete gráficos, la prese
 
 **Programación.** La corrida en sí ocurre en GitHub Actions. La orden viene de un Cloudflare Worker (`cloudflare/`, plan gratuito): sus cron triggers mandan un `workflow_dispatch` a las 16:03 hora de Argentina, de lunes a viernes, lo repiten a las 16:37, 17:37 y 19:33 (un día ya terminado cierra como `omitida` en un minuto, así que una fuente que vuelve se recupera media hora después) y piden el control diario a las 21:12; un dispatch arranca en segundos. Los cron propios de GitHub siguen en los workflows, se prenden y se apagan con la variable de repositorio `CORRIDA_AUTOMATICA`, y están apagados: en el plan gratuito llegaban con horas de atraso, y una vez pasaron la medianoche.
 
-**Presentación ejecutiva.** Sus gráficos de tipo de cambio, riesgo país, inflación y variaciones son gráficos nativos de PowerPoint: nítidos en cualquier tamaño, se les puede cambiar el estilo, y "Editar datos" abre los números del día. Los números de los ejes y los nombres de los meses siguen la configuración regional de quien abre el archivo, así que el mismo archivo muestra `1.500` en Argentina y `1,500` en un sistema en inglés. La última presentación está siempre en [`Reporte Ejecutivo.pptx`](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/raw/reporte-ejecutivo/Reporte%20Ejecutivo.pptx), en la rama `reporte-ejecutivo`. Esa rama se reconstruye todos los días como un único commit, así que nunca acumula versiones. `python scripts/presentacion_ejecutiva.py` arma la misma presentación a mano desde el warehouse.
+**Presentación ejecutiva.** Sus gráficos de tipo de cambio, riesgo país, inflación y variaciones son gráficos nativos de PowerPoint: nítidos en cualquier tamaño, se les puede cambiar el estilo, y "Editar datos" abre los números del día. Los números de los ejes y los nombres de los meses siguen la configuración regional de quien abre el archivo, así que el mismo archivo muestra `1.500` en Argentina y `1,500` en un sistema en inglés. La última presentación está siempre en [`Reporte Ejecutivo.pptx`](https://github.com/mauroemartinez/macro-argentina-report/raw/reporte-ejecutivo/Reporte%20Ejecutivo.pptx), en la rama `reporte-ejecutivo`. Esa rama se reconstruye todos los días como un único commit, así que nunca acumula versiones. `python scripts/presentacion_ejecutiva.py` arma la misma presentación a mano desde el warehouse.
 
 **Migraciones de Supabase.** `sql/` contiene el SQL aplicado a mano en el SQL Editor de Supabase; los dos archivos son idempotentes y ya están aplicados:
 

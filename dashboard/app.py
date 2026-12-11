@@ -29,7 +29,7 @@ from plotly.offline import get_plotlyjs_version
 
 AQUI = Path(__file__).resolve().parent
 DATOS = AQUI / "data"
-REPO = "https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing"
+REPO = "https://github.com/mauroemartinez/macro-argentina-report"
 
 st.set_page_config(
     page_title="Seguimiento macroeconómico | GlobalAIze",
